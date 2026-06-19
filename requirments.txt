@@ -1,0 +1,9 @@
+langchain
+langchain-core
+langgraph
+langchain-ollama
+python-dotenv
+langchain-community
+langchainhub
+bs4
+langchain_chroma
